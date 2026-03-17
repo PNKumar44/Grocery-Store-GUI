@@ -1,0 +1,22 @@
+==========================================
+       Balaji Kirana General Stores
+        Your Trusted Local Grocer
+==========================================
+Date: 25-08-2025 14:34:37
+Bill ID: 1756112677017
+Customer: Gnanadeep
+Phone: 4523222
+------------------------------------------
+Item               Qty   Price  Disc    Total
+------------------------------------------
+Milk (1L)            1   55.00  0.00    55.00
+Lays Chips           1   20.00  0.00    20.00
+------------------------------------------
+                        Subtotal:     75.00
+                  Total Discount:     10.00
+                     FINAL TOTAL:     65.00
+==========================================
+       Thank You For Your Business!
+           Please Visit Again!
+==========================================
+
